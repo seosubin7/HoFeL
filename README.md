@@ -22,7 +22,6 @@ y_hat_t^(i) = f_global(x_t) + h_t * g_i(x_t)
 ## Project Structure
 
 ```
-HoFeL/
 ├── hofel/                   # main package
 │   ├── config.py              # all hyperparameters
 │   ├── main.py                # HoFeL training entry point
