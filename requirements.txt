@@ -1,0 +1,8 @@
+torch>=2.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+matplotlib>=3.9.0
+scikit-learn>=1.4.0
+requests>=2.31.0
+selenium>=4.0.0
+webdriver-manager>=4.0.0

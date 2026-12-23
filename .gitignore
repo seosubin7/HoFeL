@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# Data files (scraped / too large)
+data/airport_data/
+data/*.csv
+!data/calendar.csv
+
+# Experiment outputs (model checkpoints, figures)
+outputs/
+
+# Paper figures (generated)
+paper/
+
+# Temp files
+*.tmp
+*.log
+*.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
